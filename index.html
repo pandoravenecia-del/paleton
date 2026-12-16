@@ -1,0 +1,1051 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>El Paletón — Estrategia para Socios Inversionistas: Volumen vs. Rentabilidad</title>
+  <meta name="description" content="Presentación estratégica y análisis financiero de ROI y KPIs para socios inversionistas de la fábrica de helados El Paletón: Distribución B2B ($0.50 → $1.50 a consignación) vs. Venta al Detal en Locales Propios ($0.50 → $3.00 + toppings)." />
+  <link rel="icon" type="image/png" href="assets/logo-el-paleton.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navegación superior -->
+  <header class="navbar" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="El Paletón Inicio">
+        <img src="assets/logo-el-paleton.png" alt="Logo oficial Distribuidora El Paletón" class="brand-logo" width="46" height="46" />
+        <span class="brand-text">
+          <strong>El Paletón</strong>
+          <small>Maracay · Inversionistas</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#planta">La Planta</a>
+        <a href="#comparativa">Volumen vs. Rentabilidad</a>
+        <a href="#locales">Locales y Toppings</a>
+        <a href="#pros-contras">Pros y Contras</a>
+        <a href="#simulador">Simulador ROI</a>
+        <a href="#kpis">KPIs</a>
+        <a href="#estrategia">Plan Híbrido</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-print" title="Imprimir o guardar como PDF">
+          <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M5 7V3h10v4M5 14H3.5A1.5 1.5 0 0 1 2 12.5v-4A1.5 1.5 0 0 1 3.5 7h13A1.5 1.5 0 0 1 18 8.5v4a1.5 1.5 0 0 1-1.5 1.5H15M5 11h10v6H5v-6Z" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>Exportar PDF</span>
+        </button>
+        <a href="#simulador" class="btn btn-primary btn-sm">Simular ROI</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO EJECUTIVO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="dot"></span>
+            Documento Estratégico para Socios Inversionistas · Planta Instalada: $17,000 USD
+          </div>
+          <h1>
+            Volumen <span class="accent-serif">vs.</span> Rentabilidad:
+            mismo helado de <em>$0.50</em>, dos resultados radicalmente distintos.
+          </h1>
+          <p class="hero-lead">
+            <strong>Tesis central:</strong> No debemos descartar la red de distribución B2B a restaurantes
+            (mismo helado de $0.50 vendido a $1.50 a consignación). Sin embargo, escalar volumen exige
+            <strong>1 persona por cada 150 helados</strong>, gastos logísticos y <strong>nueva inversión en almacenamiento</strong>;
+            mientras que vender solo <strong>200 helados/día al detal</strong> en 2 locales propios ($3.00 + toppings)
+            multiplica el margen, evita descapitalizarnos y genera liquidez inmediata.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#simulador" class="btn btn-primary">Explorar Simulador Financiero</a>
+            <a href="#comparativa" class="btn btn-outline">Ver Comparativa Completa</a>
+          </div>
+
+          <div class="hero-footnote">
+            <span>Modelo Híbrido Propuesto:</span> Caja inmediata en locales propios para financiar luego el almacenamiento y escalar la distribución B2B por bloques eficientes de 150 unidades.
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-frame">
+            <img
+              src="assets/logo-el-paleton.png"
+              alt="Sello oficial Distribuidora El Paletón"
+              class="hero-seal"
+              width="86"
+              height="86"
+            />
+            <img
+              src="assets/hero-paletas.jpg"
+              alt="Paletas artesanales gourmet de El Paletón con cobertura de chocolate, pistacho, frutos rojos y toppings"
+              id="hero-img"
+            />
+            <div class="hero-badge-card">
+              <div class="badge-label">Equivalencia de Margen Bruto Diario ($500 base · sin toppings)</div>
+              <div class="badge-comparison">
+                <div class="badge-col retail">
+                  <span class="tag">Detal ($3.00)</span>
+                  <strong class="mono">200 paletas</strong>
+                  <small>2 pers. · 0 días cobro</small>
+                </div>
+                <div class="badge-eq">=</div>
+                <div class="badge-col volume">
+                  <span class="tag">Volumen B2B ($1.50)</span>
+                  <strong class="mono">500 paletas</strong>
+                  <small>4 pers. + logística + frío</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Strip de 4 métricas clave -->
+      <div class="container">
+        <div class="hero-metrics">
+          <article class="metric-card">
+            <span class="metric-kicker">Inversión en Planta Base</span>
+            <strong class="metric-value mono">$17,000</strong>
+            <p>Máquina de 2 moldes × 26 cavidades (1,248 paletas / 8h). Escalar volumen exige inversión extra en almacenamiento.</p>
+          </article>
+          <article class="metric-card highlight-retail">
+            <span class="metric-kicker">Ventaja de Margen Unitario</span>
+            <strong class="metric-value mono">2.5× – 2.95×</strong>
+            <p>$2.50 base al detal ($2.95 con toppings) frente a $1.00 en B2B usando exactamente el mismo helado de $0.50.</p>
+          </article>
+          <article class="metric-card">
+            <span class="metric-kicker">Regla de Mano de Obra</span>
+            <strong class="metric-value mono">1 pers. / 150 u.</strong>
+            <p>200 helados al detal requieren 2 personas; 500 en B2B exigen 4 personas (y a full planta 1,248 u. exigen 9 personas).</p>
+          </article>
+          <article class="metric-card highlight-green">
+            <span class="metric-kicker">Ciclo de Cobro (Liquidez)</span>
+            <strong class="metric-value mono">0 días</strong>
+            <p>Cobro inmediato al detal frente a 30–45 días financiando $0.50 de costo directo por paleta en consignación.</p>
+          </article>
+        </div>
+      </div>
+      <!-- Onda decorativa pistacho característica de la marca -->
+      <div class="brand-wave" aria-hidden="true">
+        <svg viewBox="0 0 1440 72" preserveAspectRatio="none">
+          <path d="M0,36 C320,82 640,-8 960,34 C1180,62 1340,48 1440,24 L1440,72 L0,72 Z" fill="#B7A946" opacity="0.28" />
+          <path d="M0,48 C360,8 780,76 1140,34 C1280,18 1380,26 1440,36 L1440,72 L0,72 Z" fill="#3D1C03" />
+        </svg>
+      </div>
+    </section>
+    <section class="section section-dark" id="planta">
+      <div class="container">
+        <div class="section-header split">
+          <div>
+            <span class="section-eyebrow">01 · El Activo Industrial y los Costos Ocultos del Volumen</span>
+            <h2>Producir más no cuesta solo ingredientes: escala nómina, logística y almacenamiento</h2>
+          </div>
+          <p class="section-intro">
+            Ya invertimos $17,000 en la fábrica y unificamos la calidad en nuestro helado de $0.50. Sin embargo,
+            llevar la planta a alto volumen B2B dispara tres costos estructurales que debemos contemplar antes de comprometernos.
+          </p>
+        </div>
+
+        <div class="factory-grid">
+          <div class="factory-specs">
+            <div class="spec-item">
+              <span class="spec-num mono">1,248 / 8h</span>
+              <div>
+                <h3>Capacidad nominal instalada ($17,000)</h3>
+                <p>Máquina de 2 moldes × 26 unidades (52 por lote), capaz de producir 1,248 paletas cada 8 horas (hasta ~256/h en jornadas intensivas).</p>
+              </div>
+            </div>
+            <div class="spec-item warning">
+              <span class="spec-num mono">1 / 150 u.</span>
+              <div>
+                <h3>Escalado de personal en producción</h3>
+                <p>Por cada <strong>150 helados diarios se necesita 1 persona</strong>. Producir 500–600 paletas/día B2B exige 4 personas; operar la jornada completa (1,248 u.) exige hasta 9 personas en planta.</p>
+              </div>
+            </div>
+            <div class="spec-item warning">
+              <span class="spec-num mono">CAPEX Frío</span>
+              <div>
+                <h3>Nueva inversión en almacenamiento</h3>
+                <p>Sostener inventario de volumen y rotación a consignación exige ampliar la capacidad de congelación/cuarto frío en producción antes de despachar a gran escala.</p>
+              </div>
+            </div>
+            <div class="spec-item warning">
+              <span class="spec-num mono">Logística ↑</span>
+              <div>
+                <h3>Gastos logísticos y operativos continuos</h3>
+                <p>Transporte refrigerado, combustible, empaque individual B2B, visitas de reposición, auditoría de congeladores en restaurantes y gestión de cobranza.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="capacity-panel">
+            <div class="panel-head">
+              <h3>Uso de Capacidad y Necesidad de Personal (Turno 8h = 1,248 paletas)</h3>
+              <span class="pill">Escalado por Bloques de 150 u.</span>
+            </div>
+
+            <div class="capacity-bar-wrap" aria-label="Distribución de capacidad instalada">
+              <div class="capacity-bar">
+                <div class="cap-segment seg-retail" style="width: 16%;">
+                  <span>16%</span>
+                </div>
+                <div class="cap-segment seg-b2b" style="width: 24%;">
+                  <span>24%</span>
+                </div>
+                <div class="cap-segment seg-reserve" style="width: 60%;">
+                  <span>60%</span>
+                </div>
+              </div>
+              <div class="capacity-legend">
+                <div class="legend-item">
+                  <span class="swatch sw-retail"></span>
+                  <div>
+                    <strong>Locales Propios (200 paletas/día · 16% máquina · 2 personas)</strong>
+                    <small>Genera la mayor utilidad neta con mínima inversión de almacenamiento y cero logística externa.</small>
+                  </div>
+                </div>
+                <div class="legend-item">
+                  <span class="swatch sw-b2b"></span>
+                  <div>
+                    <strong>Red B2B Selectiva Inicial (300 paletas/día · 24% · +2 personas)</strong>
+                    <small>Dos bloques completos de 150 u. en restaurantes de alta rotación, financiando el almacenamiento con caja propia.</small>
+                  </div>
+                </div>
+                <div class="legend-item">
+                  <span class="swatch sw-reserve"></span>
+                  <div>
+                    <strong>Capacidad de Expansión (748 paletas/día · 60% libre)</strong>
+                    <small>Disponible para crecer cuando la demanda justifique sumar más personal, rutas y capacidad de cuarto frío.</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="insight-box">
+              <strong>Ventaja de unificar el producto de $0.50:</strong>
+              Al distribuir el <em>mismo</em> helado artesanal en restaurantes ($1.50) y en locales propios ($3.00),
+              estandarizamos recetas, protegemos la reputación gourmet de <strong>El Paletón</strong> y convertimos cada restaurante en vitrina real de nuestros locales.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. VOLUMEN VS RENTABILIDAD -->
+    <section class="section" id="comparativa">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-eyebrow">02 · Economía Unitaria (Unit Economics)</span>
+          <h2>Volumen vs. Rentabilidad: mismo costo ($0.50), distinta captura de valor</h2>
+          <p class="section-intro">
+            Al producir exactamente el mismo helado de $0.50, cada unidad vendida en nuestros locales deja
+            <strong>2.5× más margen bruto base</strong> (y casi <strong>3× con toppings</strong>) sin multiplicar personal, logística ni capital inmovilizado.
+          </p>
+        </div>
+
+        <div class="models-grid">
+          <!-- Modelo A: Volumen -->
+          <article class="model-card model-volume">
+            <div class="model-top">
+              <span class="model-badge badge-volume">Modelo A · Volumen B2B</span>
+              <h3>Distribución a Restaurantes a Consignación</h3>
+              <p>Mismo helado artesanal de $0.50 colocado en restaurantes ya constituidos a $1.50, pagadero únicamente al venderse.</p>
+            </div>
+
+            <div class="unit-econ-box">
+              <div class="ue-row">
+                <span>Costo directo de producción</span>
+                <strong class="mono">$0.50</strong>
+              </div>
+              <div class="ue-row">
+                <span>Precio de venta a restaurantes</span>
+                <strong class="mono">$1.50</strong>
+              </div>
+              <div class="ue-row total">
+                <span>Margen bruto por paleta</span>
+                <strong class="mono">$1.00 <small>(66.7%)</small></strong>
+              </div>
+              <div class="ue-row sub">
+                <span>Personal requerido en planta</span>
+                <strong class="mono">1 pers. / 150 helados</strong>
+              </div>
+              <div class="ue-row sub">
+                <span>Requisitos adicionales</span>
+                <strong class="tag-warn">Logística + Nuevo CAPEX frío</strong>
+              </div>
+              <div class="ue-row sub">
+                <span>Condición de cobro</span>
+                <strong class="tag-warn">Consignación (30–45 días)</strong>
+              </div>
+            </div>
+
+            <div class="model-visual-bar">
+              <div class="bar-label">
+                <span>Estructura del precio B2B ($1.50)</span>
+                <span class="mono">Costo 33.3% · Margen 66.7%</span>
+              </div>
+              <div class="mini-stack">
+                <div class="stack-cost" style="width: 33.3%;"></div>
+                <div class="stack-margin-vol" style="width: 66.7%;"></div>
+              </div>
+            </div>
+
+            <ul class="model-bullets">
+              <li>Para igualar el margen bruto base de 200 paletas al detal ($500/día) requiere <strong>500 paletas cobradas/día</strong> (y <strong>590/día</strong> si incluimos toppings).</li>
+              <li>500 paletas/día exigen <strong>4 operarios</strong> de producción, rutas refrigeradas y <strong>nueva inversión en almacenamiento</strong> en fábrica.</li>
+              <li>Al costar $0.50 cada helado, el dinero inmovilizado en inventario a consignación es 3.3× mayor que con un producto económico.</li>
+            </ul>
+          </article>
+
+          <!-- VS Divider -->
+          <div class="vs-divider" aria-hidden="true">
+            <span>VS</span>
+          </div>
+
+          <!-- Modelo B: Rentabilidad -->
+          <article class="model-card model-retail featured">
+            <div class="recommended-ribbon">Motor Principal de Caja</div>
+            <div class="model-top">
+              <span class="model-badge badge-retail">Modelo B · Rentabilidad B2C</span>
+              <h3>Venta al Detal en 2 Locales Propios + Toppings</h3>
+              <p>El mismo helado de $0.50 vendido directo al público en $3.00 con personalización de toppings y cobro al instante.</p>
+            </div>
+
+            <div class="unit-econ-box">
+              <div class="ue-row">
+                <span>Costo directo de producción</span>
+                <strong class="mono">$0.50</strong>
+              </div>
+              <div class="ue-row">
+                <span>Precio de venta al público (base)</span>
+                <strong class="mono">$3.00</strong>
+              </div>
+              <div class="ue-row total">
+                <span>Margen bruto base por paleta</span>
+                <strong class="mono">$2.50 <small>(83.3%)</small></strong>
+              </div>
+              <div class="ue-row sub accent-gold">
+                <span>+ Extra promedio por Toppings (60% adopción)</span>
+                <strong class="mono">+$0.45 neto / paleta</strong>
+              </div>
+              <div class="ue-row sub">
+                <span>Personal requerido en planta (200 u.)</span>
+                <strong class="mono">2 pers. (sin logística B2B)</strong>
+              </div>
+              <div class="ue-row sub">
+                <span>Condición de cobro</span>
+                <strong class="tag-ok">Contado / Inmediato (0 días)</strong>
+              </div>
+            </div>
+
+            <div class="model-visual-bar">
+              <div class="bar-label">
+                <span>Estructura del precio base ($3.00)</span>
+                <span class="mono">Costo 16.7% · Margen 83.3%</span>
+              </div>
+              <div class="mini-stack">
+                <div class="stack-cost" style="width: 16.7%;"></div>
+                <div class="stack-margin-ret" style="width: 83.3%;"></div>
+              </div>
+            </div>
+
+            <ul class="model-bullets">
+              <li><strong>2.5× más margen bruto</strong> base por paleta (y <strong>2.95×</strong> con toppings) sobre exactamente el mismo costo de $0.50.</li>
+              <li>Con solo <strong>200 paletas/día</strong> genera $13,000/mes de margen bruto base (<strong>$15,340/mes con toppings</strong>).</li>
+              <li>No exige ampliar almacenamiento industrial de inmediato ni financiar inventario en congeladores ajenos.</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Gráfico comparativo de esfuerzo vs resultado -->
+        <div class="effort-card">
+          <div class="effort-header">
+            <div>
+              <h3>La prueba de eficiencia: ¿qué se necesita para generar $590 de margen bruto al día?</h3>
+              <p>Comparación real incluyendo el aporte promedio de toppings en los 2 locales propios frente al volumen B2B equivalente.</p>
+            </div>
+            <span class="pill-soft">200 detal (+toppings) = 590 B2B</span>
+          </div>
+
+          <div class="effort-bars">
+            <div class="effort-row">
+              <div class="effort-meta">
+                <strong>Locales Propios (Detal $3.00 + 60% Toppings)</strong>
+                <span class="mono">200 paletas/día · 2 operarios planta · 16% turno · $0 consignación</span>
+              </div>
+              <div class="effort-track">
+                <div class="effort-fill fill-retail" style="width: 34%;">
+                  <span class="mono">200 u. (2 pers.)</span>
+                </div>
+              </div>
+            </div>
+            <div class="effort-row">
+              <div class="effort-meta">
+                <strong>Distribución B2B (Restaurantes $1.50 a Consignación)</strong>
+                <span class="mono">590 paletas/día cobradas · 4 operarios planta · 47% turno + logística + CAPEX frío</span>
+              </div>
+              <div class="effort-track">
+                <div class="effort-fill fill-volume" style="width: 100%;">
+                  <span class="mono">590 u. (4 pers. + rutas refrigeradas + almacenamiento + espera de cobro)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. LOS 2 LOCALES PROPIOS + TOPPINGS -->
+    <section class="section section-tinted" id="locales">
+      <div class="container">
+        <div class="section-header split">
+          <div>
+            <span class="section-eyebrow">03 · Operación al Detal Disponible</span>
+            <h2>Dos locales propios + el efecto multiplicador de los toppings</h2>
+          </div>
+          <p class="section-intro">
+            Disponemos de dos locales con proyección realista de <strong>200 paletas diarias</strong> combinadas (150 + 50).
+            Al vender directo al público, sumamos ingresos por toppings sin requerir un solo operario extra en fábrica.
+          </p>
+        </div>
+
+        <div class="stores-grid">
+          <article class="store-card">
+            <div class="store-head">
+              <span class="store-tag">Local Principal · Alto Tráfico</span>
+              <span class="store-share mono">75% del volumen detal</span>
+            </div>
+            <h3>Local 1 — Punto Insignia</h3>
+            <div class="store-big-num">
+              <span class="mono">150</span>
+              <small>paletas / día</small>
+            </div>
+            <div class="store-metrics">
+              <div>
+                <span>Personal planta equivalente</span>
+                <strong class="mono">1 operario exacto</strong>
+              </div>
+              <div>
+                <span>Venta diaria base ($3.00)</span>
+                <strong class="mono">$450 / día</strong>
+              </div>
+              <div>
+                <span>Margen bruto base ($2.50)</span>
+                <strong class="mono">$375 / día</strong>
+              </div>
+              <div>
+                <span>Venta mensual base (26 días)</span>
+                <strong class="mono">$11,700</strong>
+              </div>
+              <div class="gold-text">
+                <span>+ Extra Toppings (est. 60%)</span>
+                <strong class="mono">+$1,755 margen/mes</strong>
+              </div>
+            </div>
+            <p class="store-desc">
+              Alinea exactamente 1 bloque productivo de 150 paletas/día con nuestro canal de mayor rentabilidad y cobro en efectivo/tarjeta al instante.
+            </p>
+          </article>
+
+          <article class="store-card">
+            <div class="store-head">
+              <span class="store-tag tag-secondary">Local 2 · Punto Satélite</span>
+              <span class="store-share mono">25% del volumen detal</span>
+            </div>
+            <h3>Local 2 — Punto Boutique</h3>
+            <div class="store-big-num">
+              <span class="mono">50</span>
+              <small>paletas / día</small>
+            </div>
+            <div class="store-metrics">
+              <div>
+                <span>Capacidad libre del 2do operario</span>
+                <strong class="mono">100 u./día para B2B</strong>
+              </div>
+              <div>
+                <span>Venta diaria base ($3.00)</span>
+                <strong class="mono">$150 / día</strong>
+              </div>
+              <div>
+                <span>Margen bruto base ($2.50)</span>
+                <strong class="mono">$125 / día</strong>
+              </div>
+              <div>
+                <span>Venta mensual base (26 días)</span>
+                <strong class="mono">$3,900</strong>
+              </div>
+              <div class="gold-text">
+                <span>+ Extra Toppings (est. 60%)</span>
+                <strong class="mono">+$585 margen/mes</strong>
+              </div>
+            </div>
+            <p class="store-desc">
+              Amplía cobertura y aprovecha al segundo operario de planta (cuya capacidad de 150 u. deja 100 paletas/día ya cubiertas en nómina para nutrir restaurantes cercanos).
+            </p>
+          </article>
+
+          <article class="store-card toppings-card">
+            <div class="store-head">
+              <span class="store-tag tag-gold">Acelerador de Margen</span>
+              <span class="store-share mono">Sin carga de planta</span>
+            </div>
+            <h3>El Efecto Toppings</h3>
+            <p class="toppings-intro">
+              En los restaurantes el helado se entrega sellado a $1.50. En nuestros locales, la barra de toppings añade
+              utilidad pura en el punto de venta sin exigir más máquina, almacenamiento industrial ni operarios de fábrica.
+            </p>
+            <div class="topping-example">
+              <div class="te-row">
+                <span>Precio promedio topping (chocolate, pistacho, galleta, fruta)</span>
+                <strong class="mono">$1.00</strong>
+              </div>
+              <div class="te-row">
+                <span>Costo promedio insumo topping</span>
+                <strong class="mono">$0.25</strong>
+              </div>
+              <div class="te-row highlight">
+                <span>Margen neto por topping</span>
+                <strong class="mono">$0.75 (75%)</strong>
+              </div>
+            </div>
+            <div class="topping-impact">
+              <span>Con 60% de clientes agregando topping (120/día):</span>
+              <strong class="mono">+$2,340 USD / mes</strong>
+              <small>de margen bruto adicional puro (26 días), equivalente a fabricar, almacenar, repartir y cobrar <strong>2,340 paletas B2B</strong> extra al mes.</small>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PROS Y CONTRAS DE CADA MODELO -->
+    <section class="section" id="pros-contras">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-eyebrow">04 · Análisis Honesto de Riesgos y Ventajas</span>
+          <h2>Pros y Contras de cada modelo de negocio</h2>
+          <p class="section-intro">
+            Evaluación transparente para la toma de decisiones societarias, incorporando el costo real de personal, logística, almacenamiento y consignación.
+          </p>
+        </div>
+
+        <div class="pros-cons-grid">
+          <!-- Volumen B2B -->
+          <div class="pc-column">
+            <div class="pc-header pc-volume">
+              <span class="model-badge badge-volume">Modelo A · Volumen B2B</span>
+              <h3>Distribución a Restaurantes ($0.50 → $1.50 a consignación)</h3>
+            </div>
+            <div class="pc-body">
+              <div class="pc-group pros">
+                <h4>
+                  <span class="icon-circle ok" aria-hidden="true">✓</span>
+                  Ventajas (Por qué NO descartarlo)
+                </h4>
+                <ul>
+                  <li><strong>Margen B2B saludable ($1.00/unidad):</strong> Un 66.7% de margen bruto sobre venta permite rentabilidad atractiva si se controla logística y cobranza.</li>
+                  <li><strong>Misma calidad gourmet ($0.50):</strong> Al distribuir el mismo producto que vendemos en locales, cada restaurante fortalece la reputación de marca <em>El Paletón</em>.</li>
+                  <li><strong>Sin alquiler de local comercial:</strong> Aprovecha el tráfico y las mesas de restaurantes ya constituidos para multiplicar puntos de contacto.</li>
+                  <li><strong>Aprovecha el 84% de máquina libre:</strong> Permite escalar la producción y mejorar poder de compra en materias primas.</li>
+                </ul>
+              </div>
+              <div class="pc-group cons">
+                <h4>
+                  <span class="icon-circle bad" aria-hidden="true">✕</span>
+                  Desventajas y Costos Estructurales Críticos
+                </h4>
+                <ul>
+                  <li><strong>Nómina escalonada (1 persona cada 150 helados):</strong> Crecer en volumen multiplica el equipo de planta (500 u./día = 4 personas; 1,248 u./día = 9 personas).</li>
+                  <li><strong>Nueva inversión en almacenamiento en producción:</strong> Acumular stock para abastecer rutas B2B requiere ampliar cuartos fríos/congeladores industriales (nuevo CAPEX).</li>
+                  <li><strong>Gastos logísticos y operativos permanentes:</strong> Transporte refrigerado, combustible, empaque, despacho, reposición y gestión de cuentas.</li>
+                  <li><strong>Alto capital inmovilizado en consignación:</strong> Con un costo de $0.50 por paleta, financiar 30–45 días de stock en terceros exige fuerte capital de trabajo y asume riesgo de merma externa.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Rentabilidad B2C -->
+          <div class="pc-column">
+            <div class="pc-header pc-retail">
+              <span class="model-badge badge-retail">Modelo B · Rentabilidad B2C</span>
+              <h3>Venta al Detal en 2 Locales Propios ($0.50 → $3.00 + Toppings)</h3>
+            </div>
+            <div class="pc-body">
+              <div class="pc-group pros">
+                <h4>
+                  <span class="icon-circle ok" aria-hidden="true">✓</span>
+                  Ventajas (Por qué debe liderar la estrategia)
+                </h4>
+                <ul>
+                  <li><strong>Máxima captura de margen ($2.50 + toppings):</strong> 83.3% de margen bruto base (2.5× el de B2B) sobre exactamente el mismo helado de $0.50.</li>
+                  <li><strong>Liquidez diaria inmediata (DSO = 0 días):</strong> Cobramos al contado cada día, sin financiar inventario en terceros ni sufrir atrasos de pago.</li>
+                  <li><strong>Baja exigencia de planta y almacenamiento:</strong> 200 paletas/día operan con solo 2 personas en producción y sin requerir nueva infraestructura de cuarto frío industrial.</li>
+                  <li><strong>Cero logística de reparto a terceros:</strong> Abastecimiento simple a solo 2 puntos propios, control total de cadena de frío y merma mínima (&lt;2%).</li>
+                </ul>
+              </div>
+              <div class="pc-group cons">
+                <h4>
+                  <span class="icon-circle bad" aria-hidden="true">✕</span>
+                  Desventajas y Riesgos a Gestionar
+                </h4>
+                <ul>
+                  <li><strong>Gastos fijos de locales (OPEX):</strong> Alquileres, servicios públicos y personal de mostrador son fijos mes a mes independientemente del tráfico diario.</li>
+                  <li><strong>Inversión de adecuación comercial:</strong> Montaje de imagen, barra de toppings y vitrinas exhibidoras en los dos locales.</li>
+                  <li><strong>Sensibilidad a clima y flujo peatonal:</strong> Días de lluvia o temporadas bajas requieren promociones locales y marketing digital constante.</li>
+                  <li><strong>Límite de volumen por punto:</strong> Dos locales no saturan la máquina; para exprimir el activo de $17,000 a mediano plazo conviene complementar con B2B o nuevos locales.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SIMULADOR INTERACTIVO DE ROI Y FLUJO DE CAJA -->
+    <section class="section section-sim" id="simulador">
+      <div class="container">
+        <div class="section-header split">
+          <div>
+            <span class="section-eyebrow">05 · Simulador Financiero en Vivo para Socios</span>
+            <h2>Proyección interactiva de ROI, Personal, Almacenamiento y Payback</h2>
+          </div>
+          <p class="section-intro">
+            El simulador aplica automáticamente la regla de <strong>1 persona por cada 150 helados/día</strong>,
+            incorpora los <strong>gastos logísticos B2B</strong> y la <strong>nueva inversión en almacenamiento en producción</strong>
+            para evaluar el retorno real en cada escenario.
+          </p>
+        </div>
+
+        <!-- Botones de escenarios rápidos -->
+        <div class="preset-bar" role="group" aria-label="Escenarios predefinidos">
+          <span class="preset-label">Escenarios rápidos:</span>
+          <button type="button" class="preset-btn active" data-preset="base">Escenario Base (200 detal + 300 B2B)</button>
+          <button type="button" class="preset-btn" data-preset="conservador">Conservador (150 detal + 150 B2B)</button>
+          <button type="button" class="preset-btn" data-preset="optimista">Crecimiento (260 detal + 450 B2B)</button>
+          <button type="button" class="preset-btn" data-preset="max_b2b">Planta Full B2B (1,248 B2B/día · 9 pers.)</button>
+        </div>
+
+        <div class="sim-layout">
+          <!-- Controles -->
+          <aside class="sim-controls" aria-label="Variables del simulador">
+            <div class="control-group">
+              <h4>Locales Propios (Detal $3.00 + Toppings)</h4>
+
+              <label class="slider-field">
+                <div class="slider-top">
+                  <span>Paletas/día Local 1</span>
+                  <output class="mono" id="val-l1">150 u.</output>
+                </div>
+                <input type="range" id="in-l1" min="40" max="250" step="5" value="150" />
+              </label>
+
+              <label class="slider-field">
+                <div class="slider-top">
+                  <span>Paletas/día Local 2</span>
+                  <output class="mono" id="val-l2">50 u.</output>
+                </div>
+                <input type="range" id="in-l2" min="15" max="150" step="5" value="50" />
+              </label>
+
+              <label class="slider-field">
+                <div class="slider-top">
+                  <span>Adopción de Toppings (%)</span>
+                  <output class="mono" id="val-top-rate">60%</output>
+                </div>
+                <input type="range" id="in-top-rate" min="0" max="100" step="5" value="60" />
+              </label>
+
+              <label class="slider-field">
+                <div class="slider-top">
+                  <span>Ganancia neta por Topping ($)</span>
+                  <output class="mono" id="val-top-margin">$0.75</output>
+                </div>
+                <input type="range" id="in-top-margin" min="0.25" max="1.50" step="0.05" value="0.75" />
+              </label>
+
+              <label class="slider-field">
+                <div class="slider-top">
+                  <span>OPEX mensual 2 locales (alquiler, atención, servicios)</span>
+                  <output class="mono" id="val-opex-retail">$6,500</output>
+                </div>
+                <input type="range" id="in-opex-retail" min="2500" max="13000" step="250" value="6500" />
+              </label>
+            </div>
+
+            <div class="control-group">
+              <h4>Producción (1 pers. / 150 u.) y Distribución B2B ($1.50)</h4>
+
+              <label class="slider-field">
+                <div class="slider-top">
+                  <span>Paletas/día B2B vendidas y cobradas</span>
+                  <output class="mono" id="val-b2b">300 u.</output>
+                </div>
+                <input type="range" id="in-b2b" min="100" max="1248" step="24" value="300" />
+              </label>
+
+              <label class="slider-field">
+                <div class="slider-top">
+                  <span>Costo mensual por persona de producción ($)</span>
+                  <output class="mono" id="val-staff-cost">$550</output>
+                </div>
+                <input type="range" id="in-staff-cost" min="250" max="1500" step="50" value="550" />
+                <small class="field-hint">Se multiplica automáticamente según 1 operario por cada 150 helados diarios.</small>
+              </label>
+
+              <label class="slider-field">
+                <div class="slider-top">
+                  <span>Gastos logísticos y operativos B2B / mes ($)</span>
+                  <output class="mono" id="val-opex-b2b">$1,600</output>
+                </div>
+                <input type="range" id="in-opex-b2b" min="500" max="6500" step="100" value="1600" />
+                <small class="field-hint">Transporte refrigerado, combustible, empaque, rutas, cobranza y merma.</small>
+              </label>
+
+              <label class="slider-field">
+                <div class="slider-top">
+                  <span>Días de cobro en consignación (DSO)</span>
+                  <output class="mono" id="val-dso">35 días</output>
+                </div>
+                <input type="range" id="in-dso" min="15" max="60" step="5" value="35" />
+              </label>
+            </div>
+
+            <div class="control-group">
+              <h4>Inversiones (CAPEX) y Operación</h4>
+
+              <label class="slider-field">
+                <div class="slider-top">
+                  <span>Nueva inversión almacenamiento producción B2B ($)</span>
+                  <output class="mono" id="val-capex-storage">$6,000</output>
+                </div>
+                <input type="range" id="in-capex-storage" min="0" max="20000" step="500" value="6000" />
+                <small class="field-hint">Cuarto frío / congeladores industriales adicionales para volumen B2B.</small>
+              </label>
+
+              <label class="slider-field">
+                <div class="slider-top">
+                  <span>Inversión adicional adecuación 2 locales ($)</span>
+                  <output class="mono" id="val-capex-stores">$5,000</output>
+                </div>
+                <input type="range" id="in-capex-stores" min="0" max="20000" step="500" value="5000" />
+              </label>
+
+              <label class="slider-field">
+                <div class="slider-top">
+                  <span>Días operativos al mes</span>
+                  <output class="mono" id="val-days">26 días</output>
+                </div>
+                <input type="range" id="in-days" min="20" max="30" step="1" value="26" />
+              </label>
+            </div>
+          </aside>
+
+          <!-- Resultados y gráficos -->
+          <div class="sim-results">
+            <!-- 3 tarjetas comparativas de resultado -->
+            <div class="result-cards">
+              <article class="res-card res-volume">
+                <div class="res-head">
+                  <span class="res-tag">Solo Volumen B2B</span>
+                  <span class="res-cap mono" id="out-vol-cap">24% máquina</span>
+                </div>
+                <div class="res-profit">
+                  <small>Utilidad Operativa / Mes</small>
+                  <strong class="mono" id="out-vol-ebitda">$5,100</strong>
+                </div>
+                <dl class="res-dl">
+                  <div><dt>Personal planta (1/150 u.)</dt><dd class="mono" id="out-vol-staff">2 pers. ($1,100)</dd></div>
+                  <div><dt>Ingresos / mes ($1.50)</dt><dd class="mono" id="out-vol-rev">$11,700</dd></div>
+                  <div><dt>Margen Bruto ($1.00/u.)</dt><dd class="mono" id="out-vol-gm">$7,800</dd></div>
+                  <div><dt>Inversión Total (Planta + Frío)</dt><dd class="mono" id="out-vol-capex">$23,000</dd></div>
+                  <div><dt>Costo financiado en consignación</dt><dd class="mono warn-text" id="out-vol-wc">$4,550</dd></div>
+                  <div><dt>ROI Anual (s/ Inv. Total)</dt><dd class="mono" id="out-vol-roi">266%</dd></div>
+                  <div><dt>Payback (incl. desfase frío/cobro)</dt><dd class="mono" id="out-vol-payback">5.4 meses</dd></div>
+                </dl>
+              </article>
+
+              <article class="res-card res-retail">
+                <div class="res-head">
+                  <span class="res-tag">Solo Locales Propios</span>
+                  <span class="res-cap mono" id="out-ret-cap">16% máquina</span>
+                </div>
+                <div class="res-profit">
+                  <small>Utilidad Operativa / Mes</small>
+                  <strong class="mono" id="out-ret-ebitda">$7,740</strong>
+                </div>
+                <dl class="res-dl">
+                  <div><dt>Personal planta (1/150 u.)</dt><dd class="mono" id="out-ret-staff">2 pers. ($1,100)</dd></div>
+                  <div><dt>Ingresos / mes (c/ toppings)</dt><dd class="mono" id="out-ret-rev">$18,720</dd></div>
+                  <div><dt>Margen Bruto</dt><dd class="mono" id="out-ret-gm">$15,340</dd></div>
+                  <div><dt>Inversión Total (Planta + Locales)</dt><dd class="mono" id="out-ret-capex">$22,000</dd></div>
+                  <div><dt>Capital atrapado</dt><dd class="mono ok-text">$0 (Contado)</dd></div>
+                  <div><dt>ROI Anual (s/ Inv. Total)</dt><dd class="mono" id="out-ret-roi">422%</dd></div>
+                  <div><dt>Payback Inversión</dt><dd class="mono" id="out-ret-payback">2.8 meses</dd></div>
+                </dl>
+              </article>
+
+              <article class="res-card res-hybrid">
+                <div class="res-head">
+                  <span class="res-tag">Estrategia Híbrida ★</span>
+                  <span class="res-cap mono" id="out-hyb-cap">40% máquina</span>
+                </div>
+                <div class="res-profit">
+                  <small>Utilidad Operativa / Mes</small>
+                  <strong class="mono" id="out-hyb-ebitda">$13,140</strong>
+                </div>
+                <dl class="res-dl">
+                  <div><dt>Personal planta total</dt><dd class="mono" id="out-hyb-staff">4 pers. ($2,200)</dd></div>
+                  <div><dt>Ingresos Totales / mes</dt><dd class="mono" id="out-hyb-rev">$30,420</dd></div>
+                  <div><dt>Margen Bruto Combinado</dt><dd class="mono" id="out-hyb-gm">$23,140</dd></div>
+                  <div><dt>Inversión Total (Planta+Loc+Frío)</dt><dd class="mono" id="out-hyb-capex">$28,000</dd></div>
+                  <div><dt>Ahorro por sinergia de planta</dt><dd class="mono ok-text" id="out-hyb-synergy">+$300 / mes</dd></div>
+                  <div><dt>ROI Anual (s/ Inv. Total)</dt><dd class="mono" id="out-hyb-roi">563%</dd></div>
+                  <div><dt>Payback Inversión Total</dt><dd class="mono" id="out-hyb-payback">2.5 meses</dd></div>
+                </dl>
+              </article>
+            </div>
+
+            <!-- Gráfico SVG 1: Comparativa Mensual -->
+            <div class="chart-box">
+              <div class="chart-head">
+                <div>
+                  <h3>Comparativa Mensual: Ingresos, Margen Bruto y Utilidad Operativa (USD)</h3>
+                  <p>Descontando costo de helado ($0.50), nómina de planta (1 pers./150 u.), logística B2B y OPEX de locales.</p>
+                </div>
+                <div class="chart-legend-inline">
+                  <span><i class="dot-c c-rev"></i>Ingresos</span>
+                  <span><i class="dot-c c-gm"></i>Margen Bruto</span>
+                  <span><i class="dot-c c-ebitda"></i>Utilidad Operativa</span>
+                </div>
+              </div>
+              <div id="bar-chart-container" class="svg-chart-wrap"></div>
+            </div>
+
+            <!-- Gráfico SVG 2: Curva de Flujo de Caja Acumulado a 12 meses -->
+            <div class="chart-box">
+              <div class="chart-head">
+                <div>
+                  <h3>Curva de Recuperación de Inversión (Flujo de Caja Acumulado — 12 Meses)</h3>
+                  <p>Refleja la inversión inicial (incluyendo almacenamiento B2B y/o locales) y el desfase real de cobro en consignación.</p>
+                </div>
+                <div class="chart-legend-inline">
+                  <span><i class="dot-c c-hyb"></i>Híbrido (Propuesto)</span>
+                  <span><i class="dot-c c-ret"></i>Solo Locales</span>
+                  <span><i class="dot-c c-vol"></i>Solo Volumen B2B</span>
+                </div>
+              </div>
+              <div id="line-chart-container" class="svg-chart-wrap"></div>
+              <div class="sim-takeaway" id="sim-takeaway">
+                <!-- Generado dinámicamente por app.js -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. TABLERO DE KPIs CLAVE -->
+    <section class="section" id="kpis">
+      <div class="container">
+        <div class="section-header split">
+          <div>
+            <span class="section-eyebrow">06 · Gobernanza y Control Societario</span>
+            <h2>KPIs clave para monitorear ambos modelos</h2>
+          </div>
+          <p class="section-intro">
+            Métricas objetivas para que los socios evalúen eficiencia de personal, retorno del almacenamiento adicional,
+            liquidez en consignación y rentabilidad neta por canal.
+          </p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="kpi-table">
+            <thead>
+              <tr>
+                <th>Indicador (KPI)</th>
+                <th>Modelo Volumen (B2B $0.50 → $1.50)</th>
+                <th>Modelo Rentabilidad (2 Locales $0.50 → $3.00)</th>
+                <th>Meta de Control (Híbrido)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <strong>Margen Bruto Unitario</strong>
+                  <small>Mismo producto base de $0.50</small>
+                </td>
+                <td class="mono">$1.00 / paleta <span class="badge-mini vol">66.7%</span></td>
+                <td class="mono">$2.50 base · ~$2.95 c/ topping <span class="badge-mini ret">83.3%</span></td>
+                <td>Margen combinado ponderado &gt; 75%</td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>Productividad de Nómina en Planta</strong>
+                  <small>Regla operativa: 1 persona cada 150 helados/día</small>
+                </td>
+                <td class="mono" id="kpi-staff-vol">2 pers. → $150 margen/día por persona</td>
+                <td class="mono ok-text" id="kpi-staff-ret">2 pers. → $295 margen/día por persona</td>
+                <td>Escalar B2B en múltiplos exactos de 150 u./día</td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>Requerimiento de Nueva Inversión (CAPEX)</strong>
+                  <small>Adicional a los $17,000 ya invertidos en planta</small>
+                </td>
+                <td class="mono warn-text" id="kpi-capex-vol">Almacenamiento / cuarto frío ($6,000)</td>
+                <td class="mono" id="kpi-capex-ret">Adecuación 2 locales ($5,000)</td>
+                <td>Financiar el frío B2B con caja generada en locales</td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>Ciclo de Conversión de Caja (DSO)</strong>
+                  <small>Días hasta cobrar + capital inmovilizado</small>
+                </td>
+                <td class="mono warn-text">30 – 45 días (financiando $0.50/u.)</td>
+                <td class="mono ok-text">0 días (cobro inmediato)</td>
+                <td>Liquidación B2B quincenal y tope de cartera</td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>Punto de Equilibrio Diario (Break-even)</strong>
+                  <small>Unidades/día para cubrir nómina + logística/locales</small>
+                </td>
+                <td class="mono" id="kpi-be-vol">~104 paletas/día cobradas</td>
+                <td class="mono" id="kpi-be-ret">~99 paletas/día (con toppings)</td>
+                <td>Cubrir break-even de locales antes de las 3:00 p.m.</td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>Gasto Logístico y Tasa de Merma</strong>
+                  <small>Despacho refrigerado, reposición y pérdidas</small>
+                </td>
+                <td class="mono warn-text">Logística continua + merma 4%–8%</td>
+                <td class="mono ok-text">Despacho local mínimo + merma &lt; 2%</td>
+                <td>Logística B2B &lt; 15% de ventas B2B y merma &lt; 3%</td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>Retorno sobre la Inversión (ROI Anual)</strong>
+                  <small>Utilidad operativa anual / CAPEX total del modelo</small>
+                </td>
+                <td class="mono" id="kpi-roi-vol">266% anual (5.4 meses)</td>
+                <td class="mono ok-text" id="kpi-roi-ret">422% anual (2.8 meses)</td>
+                <td>Payback total &lt; 3.5 meses en estrategia híbrida</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. ESTRATEGIA HÍBRIDA RECOMENDADA -->
+    <section class="section section-roadmap" id="estrategia">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-eyebrow">07 · Propuesta Ejecutiva a los Socios</span>
+          <h2>No es «uno o el otro»: Estrategia Híbrida financiada con caja propia</h2>
+          <p class="section-intro">
+            Aprovechamos que fabricamos un solo helado premium de $0.50: primero aseguramos la rentabilidad y liquidez en
+            los 2 locales propios, y con esa misma caja financiamos la inversión en almacenamiento y logística para escalar restaurantes.
+          </p>
+        </div>
+
+        <div class="roadmap-grid">
+          <article class="phase-card">
+            <div class="phase-num mono">FASE 01</div>
+            <span class="phase-time">Meses 1 – 3 · Caja y Eficiencia</span>
+            <h3>Consolidar los 2 Locales Propios (200 paletas/día)</h3>
+            <p>
+              Arrancar con 2 operarios en producción (capacidad de 300 u./día) abasteciendo los 150 helados del Local 1 y
+              50 del Local 2, sin necesidad de nuevo cuarto frío industrial.
+            </p>
+            <ul>
+              <li>Generar flujo de caja inmediato (DSO = 0) y margen de $2.50 + toppings.</li>
+              <li>Usar las 100 u./día sobrantes del 2do operario para pruebas piloto en 3–5 restaurantes cercanos.</li>
+              <li>Recuperar inversión inicial y acumular capital para la Fase 2.</li>
+            </ul>
+          </article>
+
+          <article class="phase-card">
+            <div class="phase-num mono">FASE 02</div>
+            <span class="phase-time">Meses 4 – 6 · Almacenamiento y Bloques B2B</span>
+            <h3>Invertir en Almacenamiento con Utilidades y Activar B2B</h3>
+            <p>
+              Financiar la ampliación de congelación en planta con la caja excedente de los locales (sin nuevos aportes de
+              socios ni deuda) y escalar restaurantes por bloques exactos de 150 paletas/operario.
+            </p>
+            <ul>
+              <li>Solo sumar el 3er y 4to operario cuando la demanda B2B asegure llenar bloques de 150 u./día.</li>
+              <li>Optimizar rutas refrigeradas por zonas para mantener el costo logístico bajo control.</li>
+              <li>Exigir cortes quincenales de consignación y rotación mínima por congelador.</li>
+            </ul>
+          </article>
+
+          <article class="phase-card">
+            <div class="phase-num mono">FASE 03</div>
+            <span class="phase-time">Meses 7 – 12 · Efecto Vitrina y Escala</span>
+            <h3>Restaurantes como Vitrina + Migración a Venta en Firme</h3>
+            <p>
+              Al ser el mismo helado de $0.50 en ambos canales, cada cliente que disfruta <em>El Paletón</em> en un
+              restaurante se convierte en cliente potencial de nuestros locales y su barra de toppings.
+            </p>
+            <ul>
+              <li>Migrar restaurantes de alta rotación de consignación a compra en firme (ej. $1.40 pronto pago).</li>
+              <li>Evaluar un 3er local propio financiado 100% con utilidades acumuladas.</li>
+              <li>Maximizar el retorno de los $17,000 iniciales y consolidar una marca escalable.</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Cierre ejecutivo -->
+        <div class="closing-banner">
+          <div class="closing-copy">
+            <div class="closing-brand-row">
+              <img src="assets/logo-el-paleton.png" alt="Logo Distribuidora El Paletón" class="closing-logo" width="60" height="60" />
+              <span class="closing-kicker">Resumen para Decisión Societaria · @elpaleton_ve</span>
+            </div>
+            <h3>Mismo helado de $0.50: los locales generan la caja hoy; los restaurantes escalan el volumen mañana.</h3>
+            <p>
+              Ir directo a volumen B2B ($1.50 a consignación) exige más personal (1 cada 150 u.), logística refrigerada,
+              <strong>nueva inversión en almacenamiento</strong> y financiar $0.50/paleta en congeladores de terceros.
+              Priorizando primero las <strong>200 paletas diarias en nuestros 2 locales (+ toppings)</strong>, logramos el
+              mayor margen, recuperamos capital rápido y financiamos el crecimiento B2B sin descapitalizar a los socios.
+            </p>
+          </div>
+          <div class="closing-actions">
+            <button type="button" class="btn btn-light" id="btn-print-bottom">Imprimir / Guardar PDF</button>
+            <a href="#simulador" class="btn btn-outline-light">Ajustar Números en Simulador</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo-el-paleton.png" alt="Logo El Paletón" class="footer-logo" width="44" height="44" />
+        <div>
+          <strong>Distribuidora y Fábrica de Helados «El Paletón»</strong>
+          <p>Paletas Artesanales Maracay · Documento estratégico para socios · <a href="https://www.instagram.com/elpaleton_ve" target="_blank" rel="noopener noreferrer" class="footer-ig">@elpaleton_ve</a></p>
+        </div>
+      </div>
+      <div class="footer-meta mono">
+        Planta: $17,000 · Costo base: $0.50 · B2B: $1.50 · Detal: $3.00 + Toppings · Personal: 1 / 150 u.
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
